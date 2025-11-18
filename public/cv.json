@@ -1,0 +1,29 @@
+{
+  "name": "Seaggell Tuturoong",
+  "photo": "/seaggell.jpg",
+  "summary": "Frontend Developer with experience in React, Tailwind CSS.",
+  "contact": {
+    "email": "seaggel.tuturoong@gmail.com",
+    "phone": "+62 812-4426-2233",
+    "linkedin": "https://www.linkedin.com/in/seaggell/"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science",
+      "school": "Universitas Klabat",
+      "year": "2025"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Frontend Developer",
+      "company": "PT Sinar Kehidupan",
+      "year": "2022 - Present",
+      "description": "Developed and maintained React applications."
+    }
+  ],
+  "skills": [
+    { "name": "React" },
+    { "name": "Tailwind" }
+  ]
+}
